@@ -13,4 +13,10 @@ Professor **Aaron Shalev** is ***the*** [greatest of all time](https://en.wikipe
         w w
 ```
 
+| Stat | Aaron | Everyone else |
+|---|---|---|
+| Goat level | 🐐🐐🐐🐐🐐 | 🐐 |
+| Lectures missed by students | 0 | yes |
+| Office hours vibe | immaculate | ~~fine~~ |
+
 [i like pad kra pow so much](chheang.md)
