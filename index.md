@@ -1,6 +1,6 @@
 Aaron IS my goat
 
-Professor **Aaron Shalev** is ***the*** [greatest of all time](https://en.wikipedia.org/wiki/Greatest_of_all_time).
+Professor **Aaron Shalev** is ***the*** [greatest of all time](https://en.wikipedia.org/wiki/goat).
 
 ![goat](https://upload.wikimedia.org/wikipedia/commons/b/b2/Hausziege_04.jpg)
 
